@@ -91,7 +91,8 @@ const DOC_TITLES: Record<string, string> = {
   "roadmap/Tech agency.md": "Starting a tech agency",
   "roadmap/comeback.md": "The comeback plan",
   "paypal-series/timetable-plan.md": "30-day preparation plan",
-  "government-internships-2025/August.md": "Open internships, August 2025",
+  "government-internships-2025/Internship-Calendar-2027.md": "Internship calendar 2027",
+  "government-internships-2025/August.md": "August 2025 list (archive)",
 };
 
 export type Heading = { id: string; text: string };
@@ -280,7 +281,9 @@ export function getRepos(): Repo[] {
     .filter((m): m is RepoMeta => !!m && fs.existsSync(path.join(CONTENT, m.name)))
     .map((m) => {
       const all = fs.existsSync(path.join(CONTENT, m.name, "README.md")) && !m.files.includes("README.md") ? [...m.files, "README.md"] : m.files;
-      const files = [...all].sort((a, b) => (a === "README.md" ? -1 : b === "README.md" ? 1 : (DOC_TITLES[`${m.name}/${a}`] ?? a).localeCompare(DOC_TITLES[`${m.name}/${b}`] ?? b)));
+      const title = (f: string) => DOC_TITLES[`${m.name}/${f}`] ?? f;
+      const archived = (f: string) => (/\(archive\)/i.test(title(f)) ? 1 : 0);
+      const files = [...all].sort((a, b) => (a === "README.md" ? -1 : b === "README.md" ? 1 : archived(a) - archived(b) || title(a).localeCompare(title(b))));
       // a README that is only a title line isn't worth its own page
       const usable = files.filter((f) => forSite(fs.readFileSync(path.join(CONTENT, m.name, f), "utf8")).trim().length > 200);
       const slugs = new Map(usable.map((f) => [f, f === "README.md" ? "" : fileSlug(f)]));
