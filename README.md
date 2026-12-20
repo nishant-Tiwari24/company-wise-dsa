@@ -41,6 +41,16 @@ Free, open source, and updated by the community. If it helps you, **star the rep
 
 Company question data: [liquidslr/leetcode-company-wise-problems](https://github.com/liquidslr/leetcode-company-wise-problems), community-reported.
 
+## Drive library
+
+Every PDF from the shared Google Drive is also on the website, with its cover, and each company page shows that company's PDF sheets: **[Browse the Drive library →](https://nishant-company-wise-dsa.vercel.app/drive/)**
+
+| Folder | What's inside | Open |
+|---|---|---|
+| **Company-wise DSA PDFs** | 41 LeetCode-tagged question sheets and interview guides: Google, Amazon, Microsoft, Facebook, Oracle, Walmart, Uber, VMware and more | [Google Drive](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) |
+| **50 tricks to identify DSA patterns** | 160 files: patterns, cheat sheets, concept-wise notes, algorithms, DP and interview preparation | [Google Drive](https://drive.google.com/drive/folders/1Da_v5uHIvBscWcRRgMsYGq-hJ00dQL9Y) |
+| **2000 top companies HR email IDs** | Company-wise HR contacts for cold emails and referrals | [Google Drive](https://drive.google.com/drive/folders/1hJlxWGMr1UfV9UH84d_HjFP7InTMpPII) |
+
 <!-- generated:end -->
 
 My Special DSA Notes: https://yournishaant.rpy.club/course/APlFbgQQfN
@@ -53,41 +63,41 @@ Internship Calender: https://aicteinternship.in/off-campus-internship-calendar-2
 
 | Company Name        | DSA Problem Link                                                                                                                                       | Tricks for Solving Patterns                          |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-|  Google              | [2324 Google questions](https://nishant-company-wise-dsa.vercel.app/companies/google/) | Focus on backtracking and dynamic programming.       |
-|  Microsoft           | [1371 Microsoft questions](https://nishant-company-wise-dsa.vercel.app/companies/microsoft/) | Practice binary search, greedy algorithms.           |
-|  Amazon              | [2015 Amazon questions](https://nishant-company-wise-dsa.vercel.app/companies/amazon/) | Work on sliding window, heap, and DFS/BFS.           |
-|  Facebook            | [1396 Meta questions](https://nishant-company-wise-dsa.vercel.app/companies/meta/) | Master recursion, graphs, and bit manipulation.      |
-|  Apple               | [282 Apple questions](https://nishant-company-wise-dsa.vercel.app/companies/apple/) | Prioritize dynamic programming and divide and conquer.|
-|  Adobe               | [147 Adobe questions](https://nishant-company-wise-dsa.vercel.app/companies/adobe/) | Practice sorting and searching techniques.           |
-|  Goldman Sachs       | [246 Goldman Sachs questions](https://nishant-company-wise-dsa.vercel.app/companies/goldman-sachs/) | Focus on arrays, hashing, and string manipulation.   |
-|  Uber                | [336 Uber questions](https://nishant-company-wise-dsa.vercel.app/companies/uber/) | Work on graphs, BFS/DFS, and Dijkstra's algorithm.   |
-|  LinkedIn            | [171 LinkedIn questions](https://nishant-company-wise-dsa.vercel.app/companies/linkedin/) | Focus on two-pointer and sliding window techniques.  |
-|  Netflix             | [28 Netflix questions](https://nishant-company-wise-dsa.vercel.app/companies/netflix/) | Prioritize dynamic programming and DP on trees.      |
-|  Twitter             | [51 X questions](https://nishant-company-wise-dsa.vercel.app/companies/x/) | Work on greedy algorithms and interval problems.     |
-|  Dropbox             | [22 Dropbox questions](https://nishant-company-wise-dsa.vercel.app/companies/dropbox/) | Master recursion and binary search on sorted arrays. |
-|  Airbnb              | [62 Airbnb questions](https://nishant-company-wise-dsa.vercel.app/companies/airbnb/) | Practice graph traversal and backtracking.           |
-|  Salesforce          | [196 Salesforce questions](https://nishant-company-wise-dsa.vercel.app/companies/salesforce/) | Work on greedy algorithms and dynamic programming.   |
-|  Oracle              | [282 Oracle questions](https://nishant-company-wise-dsa.vercel.app/companies/oracle/) | Focus on matrix traversal and dynamic programming.   |
-|  PayPal              | [93 PayPal questions](https://nishant-company-wise-dsa.vercel.app/companies/paypal/) | Prioritize binary search and sorting problems.       |
-|  Walmart             | [135 Walmart Labs questions](https://nishant-company-wise-dsa.vercel.app/companies/walmart-labs/) | Focus on hashing, prefix sums, and arrays.           |
-|  Expedia             | [68 Expedia questions](https://nishant-company-wise-dsa.vercel.app/companies/expedia/) | Practice stack-based problems and recursion.         |
-|  Snap                | [83 Snap questions](https://nishant-company-wise-dsa.vercel.app/companies/snap/) | Focus on graphs and dynamic programming.             |
-|  Yahoo               | [30 Yahoo questions](https://nishant-company-wise-dsa.vercel.app/companies/yahoo/) | Work on linked lists and recursion.                  |
-|  DoorDash            | [69 DoorDash questions](https://nishant-company-wise-dsa.vercel.app/companies/doordash/) | Master binary trees and backtracking.                |
-|  Stripe              | [12 Stripe questions](https://nishant-company-wise-dsa.vercel.app/companies/stripe/) | Practice greedy algorithms and string manipulation.  |
-|  Lyft                | [25 Lyft questions](https://nishant-company-wise-dsa.vercel.app/companies/lyft/) | Focus on two-pointer and sliding window techniques.  |
-|  Intuit              | [56 Intuit questions](https://nishant-company-wise-dsa.vercel.app/companies/intuit/) | Work on backtracking and dynamic programming.        |
-|  IBM                 | [166 IBM questions](https://nishant-company-wise-dsa.vercel.app/companies/ibm/) | Master dynamic programming and recursion problems.   |
-|  Atlassian           | [57 Atlassian questions](https://nishant-company-wise-dsa.vercel.app/companies/atlassian/) | Focus on graph traversal and dynamic programming.    |
-|  Reddit              | [4 Reddit questions](https://nishant-company-wise-dsa.vercel.app/companies/reddit/) | Work on hashing and bit manipulation.                |
-|  Pinterest           | [41 Pinterest questions](https://nishant-company-wise-dsa.vercel.app/companies/pinterest/) | Master recursion and divide and conquer techniques.  |
-|  Spotify             | [15 Spotify questions](https://nishant-company-wise-dsa.vercel.app/companies/spotify/) | Focus on sorting, searching, and heaps.              |
-|  Bloomberg           | [1239 Bloomberg questions](https://nishant-company-wise-dsa.vercel.app/companies/bloomberg/) | Work on arrays, dynamic programming, and graphs.     |
-|  Cisco               | [77 Cisco questions](https://nishant-company-wise-dsa.vercel.app/companies/cisco/) | Focus on linked lists and dynamic programming.       |
-|  ByteDance           | [59 ByteDance questions](https://nishant-company-wise-dsa.vercel.app/companies/bytedance/) | Master sorting algorithms and binary search.         |
-|  Tesla               | [40 Tesla questions](https://nishant-company-wise-dsa.vercel.app/companies/tesla/) | Work on graph traversal and dynamic programming.     |
-|  TikTok              | [317 TikTok questions](https://nishant-company-wise-dsa.vercel.app/companies/tiktok/) | Prioritize dynamic programming and recursion.        |
-|  Nvidia              | [131 Nvidia questions](https://nishant-company-wise-dsa.vercel.app/companies/nvidia/) | Practice bit manipulation and backtracking.          |
+|  Google              | [2324 Google questions](https://nishant-company-wise-dsa.vercel.app/companies/google/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on backtracking and dynamic programming.       |
+|  Microsoft           | [1371 Microsoft questions](https://nishant-company-wise-dsa.vercel.app/companies/microsoft/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Practice binary search, greedy algorithms.           |
+|  Amazon              | [2015 Amazon questions](https://nishant-company-wise-dsa.vercel.app/companies/amazon/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on sliding window, heap, and DFS/BFS.           |
+|  Facebook            | [1396 Meta questions](https://nishant-company-wise-dsa.vercel.app/companies/meta/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Master recursion, graphs, and bit manipulation.      |
+|  Apple               | [282 Apple questions](https://nishant-company-wise-dsa.vercel.app/companies/apple/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Prioritize dynamic programming and divide and conquer.|
+|  Adobe               | [147 Adobe questions](https://nishant-company-wise-dsa.vercel.app/companies/adobe/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Practice sorting and searching techniques.           |
+|  Goldman Sachs       | [246 Goldman Sachs questions](https://nishant-company-wise-dsa.vercel.app/companies/goldman-sachs/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on arrays, hashing, and string manipulation.   |
+|  Uber                | [336 Uber questions](https://nishant-company-wise-dsa.vercel.app/companies/uber/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on graphs, BFS/DFS, and Dijkstra's algorithm.   |
+|  LinkedIn            | [171 LinkedIn questions](https://nishant-company-wise-dsa.vercel.app/companies/linkedin/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on two-pointer and sliding window techniques.  |
+|  Netflix             | [28 Netflix questions](https://nishant-company-wise-dsa.vercel.app/companies/netflix/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Prioritize dynamic programming and DP on trees.      |
+|  Twitter             | [51 X questions](https://nishant-company-wise-dsa.vercel.app/companies/x/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on greedy algorithms and interval problems.     |
+|  Dropbox             | [22 Dropbox questions](https://nishant-company-wise-dsa.vercel.app/companies/dropbox/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Master recursion and binary search on sorted arrays. |
+|  Airbnb              | [62 Airbnb questions](https://nishant-company-wise-dsa.vercel.app/companies/airbnb/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Practice graph traversal and backtracking.           |
+|  Salesforce          | [196 Salesforce questions](https://nishant-company-wise-dsa.vercel.app/companies/salesforce/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on greedy algorithms and dynamic programming.   |
+|  Oracle              | [282 Oracle questions](https://nishant-company-wise-dsa.vercel.app/companies/oracle/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on matrix traversal and dynamic programming.   |
+|  PayPal              | [93 PayPal questions](https://nishant-company-wise-dsa.vercel.app/companies/paypal/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Prioritize binary search and sorting problems.       |
+|  Walmart             | [135 Walmart Labs questions](https://nishant-company-wise-dsa.vercel.app/companies/walmart-labs/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on hashing, prefix sums, and arrays.           |
+|  Expedia             | [68 Expedia questions](https://nishant-company-wise-dsa.vercel.app/companies/expedia/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Practice stack-based problems and recursion.         |
+|  Snap                | [83 Snap questions](https://nishant-company-wise-dsa.vercel.app/companies/snap/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on graphs and dynamic programming.             |
+|  Yahoo               | [30 Yahoo questions](https://nishant-company-wise-dsa.vercel.app/companies/yahoo/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on linked lists and recursion.                  |
+|  DoorDash            | [69 DoorDash questions](https://nishant-company-wise-dsa.vercel.app/companies/doordash/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Master binary trees and backtracking.                |
+|  Stripe              | [12 Stripe questions](https://nishant-company-wise-dsa.vercel.app/companies/stripe/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Practice greedy algorithms and string manipulation.  |
+|  Lyft                | [25 Lyft questions](https://nishant-company-wise-dsa.vercel.app/companies/lyft/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on two-pointer and sliding window techniques.  |
+|  Intuit              | [56 Intuit questions](https://nishant-company-wise-dsa.vercel.app/companies/intuit/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on backtracking and dynamic programming.        |
+|  IBM                 | [166 IBM questions](https://nishant-company-wise-dsa.vercel.app/companies/ibm/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Master dynamic programming and recursion problems.   |
+|  Atlassian           | [57 Atlassian questions](https://nishant-company-wise-dsa.vercel.app/companies/atlassian/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on graph traversal and dynamic programming.    |
+|  Reddit              | [4 Reddit questions](https://nishant-company-wise-dsa.vercel.app/companies/reddit/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on hashing and bit manipulation.                |
+|  Pinterest           | [41 Pinterest questions](https://nishant-company-wise-dsa.vercel.app/companies/pinterest/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Master recursion and divide and conquer techniques.  |
+|  Spotify             | [15 Spotify questions](https://nishant-company-wise-dsa.vercel.app/companies/spotify/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on sorting, searching, and heaps.              |
+|  Bloomberg           | [1239 Bloomberg questions](https://nishant-company-wise-dsa.vercel.app/companies/bloomberg/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on arrays, dynamic programming, and graphs.     |
+|  Cisco               | [77 Cisco questions](https://nishant-company-wise-dsa.vercel.app/companies/cisco/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Focus on linked lists and dynamic programming.       |
+|  ByteDance           | [59 ByteDance questions](https://nishant-company-wise-dsa.vercel.app/companies/bytedance/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Master sorting algorithms and binary search.         |
+|  Tesla               | [40 Tesla questions](https://nishant-company-wise-dsa.vercel.app/companies/tesla/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Work on graph traversal and dynamic programming.     |
+|  TikTok              | [317 TikTok questions](https://nishant-company-wise-dsa.vercel.app/companies/tiktok/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Prioritize dynamic programming and recursion.        |
+|  Nvidia              | [131 Nvidia questions](https://nishant-company-wise-dsa.vercel.app/companies/nvidia/) · [PDF sheets](https://drive.google.com/drive/folders/1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22) | Practice bit manipulation and backtracking.          |
 
 <!-- site:hide -->
 ## Star history

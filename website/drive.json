@@ -1,0 +1,954 @@
+{
+ "updated": "2026-12-20T06:04:31.826Z",
+ "folders": [
+  {
+   "id": "1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22",
+   "title": "Company-wise DSA PDFs",
+   "blurb": "LeetCode-tagged question sheets and interview guides for Google, Amazon, Microsoft, Facebook, Oracle, Walmart and more.",
+   "items": [
+    {
+     "name": "Adobe - LeetCode.pdf",
+     "id": "17ZHtDgJMtAzIxq-D4yKftpCmRUL-6fK7"
+    },
+    {
+     "name": "adobe dsa.pdf",
+     "id": "1bsuXN4ywdZ-HAELo1Dqrf1t6fEGRGSJn"
+    },
+    {
+     "name": "Amazon - LeetCode-1.pdf",
+     "id": "1NpxHEXo48NAway0luJjGHFAhXas6yB29"
+    },
+    {
+     "name": "Amazon DSA sheet .pdf",
+     "id": "1pMBBTZitLDbXYXh9ERv1BvliDueQQ2d9"
+    },
+    {
+     "name": "Amazon Part 2.pdf",
+     "id": "15gHKFIB7UIay2CRd9ys77KypBZbjxB4i"
+    },
+    {
+     "name": "Amazon Tagged LeetCode Problems .pdf",
+     "id": "1KXC6W5ha639WhIRBdKgXTWj56pB0Tfx5"
+    },
+    {
+     "name": "Amazon_6_months.pdf",
+     "id": "1cVOHGsPLv03rDIkPbzjoqkAVngALr2tP"
+    },
+    {
+     "name": "Amazon_DSA.pdf",
+     "id": "1BHqAyc4LZohLYXnFMqm-Bx13BlmrGVCv"
+    },
+    {
+     "name": "Apple - LeetCode.pdf",
+     "id": "1th09NtmpGke55ehV5lli2PxAkU4ZRFYS"
+    },
+    {
+     "name": "Copy of Walmart Tagged LeetCode Problems.pdf",
+     "id": "1RrG5Znz1wUxpuNE8JGodxQkJW1hrNT8-"
+    },
+    {
+     "name": "Directi.pdf",
+     "id": "17BU75skV9FjSpn2ItYxFlY6Ghqn9wwKx"
+    },
+    {
+     "name": "Expedia - LeetCode.pdf",
+     "id": "1lFRRHyJcVijDkpl_Bapce7O51-AZEUvy"
+    },
+    {
+     "name": "Facebook - LeetCode.pdf",
+     "id": "1z5N-r3rlSayU5xTJMlgGOT0wjnvDbSuN"
+    },
+    {
+     "name": "Facebook Tagged LeetCode Problems.pdf",
+     "id": "1YLEfjzBwe9L2wkUt_ra_zh7pRrWvxE9H"
+    },
+    {
+     "name": "Facebook_Leetcode_6_months.pdf",
+     "id": "1fE2cQ4xPEARvwm6hFmZX4NRoCbtQZbxX"
+    },
+    {
+     "name": "Goldman Sachs Tagged LeetCode Problems .pdf",
+     "id": "1x23aXbdRKomv2BwhwoURyf7Ihkl0y4dm"
+    },
+    {
+     "name": "Google Interview Guide.pdf",
+     "id": "1qCK4oCoxkTDtxG713HFy4n_Uy5e6s6OB"
+    },
+    {
+     "name": "Google Tagged LeetCode Problems  .pdf",
+     "id": "1RQl0-2cLNdpx8oXQe3EVHwxAllMqTMQe"
+    },
+    {
+     "name": "Google_Questions_Part1.pdf",
+     "id": "1Dw7gUQw5rshyCQanEhctdPecViXNr8fR"
+    },
+    {
+     "name": "How to prepare for your SDE interview at Amazon.pdf",
+     "id": "1GFlSrQs9iu0VGDdjWVFJq4Uz-EmVV9TY"
+    },
+    {
+     "name": "JP Morgan Tagged LeetCode Problems.pdf",
+     "id": "1KQUcgzZcDQxLg8_zALeTYCic--qdFqXY"
+    },
+    {
+     "name": "LeetCode SQL .pdf",
+     "id": "1ttNHToTGYD9Bndq4bKJBVXoL-ony0KZD"
+    },
+    {
+     "name": "Linkedin Tagged LeetCode Problems.pdf",
+     "id": "1ndzjEslglDWzF1qRtjpAk7crsqeSiZBN"
+    },
+    {
+     "name": "Microsoft - LeetCode.pdf",
+     "id": "1CJh4mUiIi3i3CCUeeeRd6GozKvQwBFS-"
+    },
+    {
+     "name": "Microsoft dsa.pdf",
+     "id": "1WzGSkcpcK47aX8UqP9p11VqT7-bvAqGZ"
+    },
+    {
+     "name": "Microsoft Leetcode.pdf",
+     "id": "1-zbQYPiLlF0J5tal5_xP-7hXF2S9ovin"
+    },
+    {
+     "name": "Microsoft Tagged LeetCode Problems.pdf",
+     "id": "15RoBD3vJWeRqd2G220HUPVBlFt09_gIh"
+    },
+    {
+     "name": "Oracle - DSA Interview Question with Solutions(1).pdf",
+     "id": "1jgdHxVgXgZ_rqlrGvJG13Td6P-EfgNCo"
+    },
+    {
+     "name": "Oracle - DSA Interview Question with Solutions.pdf",
+     "id": "1GMQvKtR6qnn0ffEyv7pOZql9twly52dA"
+    },
+    {
+     "name": "Oracle - LeetCode.pdf",
+     "id": "1VVAQ5V9sJqmvbGZxCvxDHK5v5aHAWd5a"
+    },
+    {
+     "name": "Stacks, Queues And Linked Lists.pdf",
+     "id": "1G7xaKn31rYBu2Lurr5S0ykEYuhlN_uja"
+    },
+    {
+     "name": "Top google question part-1.pdf",
+     "id": "1PixyRr1E3Wo7cg_bOHiTUXsyEKhTozCn"
+    },
+    {
+     "name": "Top google question part-2.pdf",
+     "id": "18RTDnkpH9bDEROq44P4YvXCKTcYt8gWz"
+    },
+    {
+     "name": "Twitter - LeetCode.pdf",
+     "id": "1DB5Chf95jnNod8-nPEVh-yl2L5lhk7yV"
+    },
+    {
+     "name": "Twitter Tagged LeetCode Problems.pdf",
+     "id": "11IWBZTHa49WIz2EnFMd-3q_y6mKQWS3w"
+    },
+    {
+     "name": "Uber Tagged LeetCode Problems  .pdf",
+     "id": "1MIt8Bg0I2WJUEwsiYEhqmyLMS3NH1e_z"
+    },
+    {
+     "name": "Visa - LeetCode.pdf",
+     "id": "1iIPFRcwcNNuwz9GyhijVOZxzJv6exuhU"
+    },
+    {
+     "name": "VMware - LeetCode.pdf",
+     "id": "1QpuTKd6UEmLrZ4MPiWmJrh58EepbAnEJ"
+    },
+    {
+     "name": "VMware Tagged LeetCode Problems.pdf",
+     "id": "1xsbS8Q4Ybax2XpxRaFTnsYmVjB96k_Tw"
+    },
+    {
+     "name": "Walmart Labs - LeetCode.pdf",
+     "id": "1QxQTZ78UEXM-8-DExUxsXMS4vj6yrmBQ"
+    },
+    {
+     "name": "𝐀𝐌𝐀𝐙𝐎𝐍 𝐒𝐃𝐄 𝐑𝐄𝐕𝐈𝐒𝐈𝐎𝐍 𝐒𝐇𝐄𝐄𝐓.pdf",
+     "id": "1Kjnp9mKch4L0Prz0yDB2vfEhm3JawtmK"
+    }
+   ]
+  },
+  {
+   "id": "1Da_v5uHIvBscWcRRgMsYGq-hJ00dQL9Y",
+   "title": "50 tricks to identify DSA patterns",
+   "blurb": "Patterns, cheat sheets, concept-wise notes, algorithms, dynamic programming and interview preparation.",
+   "items": [
+    {
+     "name": "Algorithms",
+     "folder": "1LTFmjwfwgnHham1wEXWI3NgpiumCHEVM",
+     "items": [
+      {
+       "name": "algorithm .pdf",
+       "id": "19EVB5pWcsotFYjVzuvsiF1p-zOXmRB1Y"
+      },
+      {
+       "name": "Algorithm Design by Jon Kleinberg, Eva Tardos.pdf",
+       "id": "1Gwk8jV6fzQC1K6LD4zdJV6j4mfbQO_c6"
+      },
+      {
+       "name": "Algorithm interview questions .pdf",
+       "id": "19JBDfQOeM88rEDmK4O5P3IfzhDR_H5mV"
+      },
+      {
+       "name": "Algorithm notes!.pdf",
+       "id": "1OFUjTgqtAwpMMJgKe7iGxLHuv86Ptx8N"
+      },
+      {
+       "name": "algorithm.pdf",
+       "id": "1KRNJ4wKCPc1zXvJOnbYxfX7hoXlDyFj9"
+      },
+      {
+       "name": "Algorithms .pdf",
+       "id": "1BSdOR4Mz1gjCNdTO59pxPKGJ9gw8C9US"
+      },
+      {
+       "name": "Algorithms _ Flowchart Manual.pdf",
+       "id": "1y8aPkBEq29nZlOa2PFps6E1bZGQ6LFuf"
+      },
+      {
+       "name": "Algorithms and Problem Solving Tips.pdf",
+       "id": "1iKy-NfEkhTE6IDVofCUVZTADzVev7Kej"
+      },
+      {
+       "name": "Algorithms Every Developer Should Know.pdf",
+       "id": "19JAaSctNEhBol18LIilQglYgDOElBi_d"
+      },
+      {
+       "name": "Algorithms.pdf",
+       "id": "19Gzjl7LgswqqGzagv_tdHzhb8HXVlCF3"
+      },
+      {
+       "name": "important graph algorithms.pdf",
+       "id": "1kGMCxSY24OmSpb59YZWp5ysuNTg5_wqV"
+      },
+      {
+       "name": "intro_to_algorithms.pdf",
+       "id": "1KIlb_IfN0PfGT5eGlWr22ORJ5TFuMYqU"
+      },
+      {
+       "name": "Sorting algorithm .pdf",
+       "id": "1N_VmYv5t2LWG7EZd2x2zjtdqk2VjyuIu"
+      }
+     ]
+    },
+    {
+     "name": "Company Wise DSA Materials",
+     "folder": "1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22",
+     "items": [
+      {
+       "name": "Adobe - LeetCode.pdf",
+       "id": "17ZHtDgJMtAzIxq-D4yKftpCmRUL-6fK7"
+      },
+      {
+       "name": "adobe dsa.pdf",
+       "id": "1bsuXN4ywdZ-HAELo1Dqrf1t6fEGRGSJn"
+      },
+      {
+       "name": "Amazon - LeetCode-1.pdf",
+       "id": "1NpxHEXo48NAway0luJjGHFAhXas6yB29"
+      },
+      {
+       "name": "Amazon DSA sheet .pdf",
+       "id": "1pMBBTZitLDbXYXh9ERv1BvliDueQQ2d9"
+      },
+      {
+       "name": "Amazon Part 2.pdf",
+       "id": "15gHKFIB7UIay2CRd9ys77KypBZbjxB4i"
+      },
+      {
+       "name": "Amazon Tagged LeetCode Problems .pdf",
+       "id": "1KXC6W5ha639WhIRBdKgXTWj56pB0Tfx5"
+      },
+      {
+       "name": "Amazon_6_months.pdf",
+       "id": "1cVOHGsPLv03rDIkPbzjoqkAVngALr2tP"
+      },
+      {
+       "name": "Amazon_DSA.pdf",
+       "id": "1BHqAyc4LZohLYXnFMqm-Bx13BlmrGVCv"
+      },
+      {
+       "name": "Apple - LeetCode.pdf",
+       "id": "1th09NtmpGke55ehV5lli2PxAkU4ZRFYS"
+      },
+      {
+       "name": "Copy of Walmart Tagged LeetCode Problems.pdf",
+       "id": "1RrG5Znz1wUxpuNE8JGodxQkJW1hrNT8-"
+      },
+      {
+       "name": "Directi.pdf",
+       "id": "17BU75skV9FjSpn2ItYxFlY6Ghqn9wwKx"
+      },
+      {
+       "name": "Expedia - LeetCode.pdf",
+       "id": "1lFRRHyJcVijDkpl_Bapce7O51-AZEUvy"
+      },
+      {
+       "name": "Facebook - LeetCode.pdf",
+       "id": "1z5N-r3rlSayU5xTJMlgGOT0wjnvDbSuN"
+      },
+      {
+       "name": "Facebook Tagged LeetCode Problems.pdf",
+       "id": "1YLEfjzBwe9L2wkUt_ra_zh7pRrWvxE9H"
+      },
+      {
+       "name": "Facebook_Leetcode_6_months.pdf",
+       "id": "1fE2cQ4xPEARvwm6hFmZX4NRoCbtQZbxX"
+      },
+      {
+       "name": "Goldman Sachs Tagged LeetCode Problems .pdf",
+       "id": "1x23aXbdRKomv2BwhwoURyf7Ihkl0y4dm"
+      },
+      {
+       "name": "Google Interview Guide.pdf",
+       "id": "1qCK4oCoxkTDtxG713HFy4n_Uy5e6s6OB"
+      },
+      {
+       "name": "Google Tagged LeetCode Problems  .pdf",
+       "id": "1RQl0-2cLNdpx8oXQe3EVHwxAllMqTMQe"
+      },
+      {
+       "name": "Google_Questions_Part1.pdf",
+       "id": "1Dw7gUQw5rshyCQanEhctdPecViXNr8fR"
+      },
+      {
+       "name": "How to prepare for your SDE interview at Amazon.pdf",
+       "id": "1GFlSrQs9iu0VGDdjWVFJq4Uz-EmVV9TY"
+      },
+      {
+       "name": "JP Morgan Tagged LeetCode Problems.pdf",
+       "id": "1KQUcgzZcDQxLg8_zALeTYCic--qdFqXY"
+      },
+      {
+       "name": "LeetCode SQL .pdf",
+       "id": "1ttNHToTGYD9Bndq4bKJBVXoL-ony0KZD"
+      },
+      {
+       "name": "Linkedin Tagged LeetCode Problems.pdf",
+       "id": "1ndzjEslglDWzF1qRtjpAk7crsqeSiZBN"
+      },
+      {
+       "name": "Microsoft - LeetCode.pdf",
+       "id": "1CJh4mUiIi3i3CCUeeeRd6GozKvQwBFS-"
+      },
+      {
+       "name": "Microsoft dsa.pdf",
+       "id": "1WzGSkcpcK47aX8UqP9p11VqT7-bvAqGZ"
+      },
+      {
+       "name": "Microsoft Leetcode.pdf",
+       "id": "1-zbQYPiLlF0J5tal5_xP-7hXF2S9ovin"
+      },
+      {
+       "name": "Microsoft Tagged LeetCode Problems.pdf",
+       "id": "15RoBD3vJWeRqd2G220HUPVBlFt09_gIh"
+      },
+      {
+       "name": "Oracle - DSA Interview Question with Solutions(1).pdf",
+       "id": "1jgdHxVgXgZ_rqlrGvJG13Td6P-EfgNCo"
+      },
+      {
+       "name": "Oracle - DSA Interview Question with Solutions.pdf",
+       "id": "1GMQvKtR6qnn0ffEyv7pOZql9twly52dA"
+      },
+      {
+       "name": "Oracle - LeetCode.pdf",
+       "id": "1VVAQ5V9sJqmvbGZxCvxDHK5v5aHAWd5a"
+      },
+      {
+       "name": "Stacks, Queues And Linked Lists.pdf",
+       "id": "1G7xaKn31rYBu2Lurr5S0ykEYuhlN_uja"
+      },
+      {
+       "name": "Top google question part-1.pdf",
+       "id": "1PixyRr1E3Wo7cg_bOHiTUXsyEKhTozCn"
+      },
+      {
+       "name": "Top google question part-2.pdf",
+       "id": "18RTDnkpH9bDEROq44P4YvXCKTcYt8gWz"
+      },
+      {
+       "name": "Twitter - LeetCode.pdf",
+       "id": "1DB5Chf95jnNod8-nPEVh-yl2L5lhk7yV"
+      },
+      {
+       "name": "Twitter Tagged LeetCode Problems.pdf",
+       "id": "11IWBZTHa49WIz2EnFMd-3q_y6mKQWS3w"
+      },
+      {
+       "name": "Uber Tagged LeetCode Problems  .pdf",
+       "id": "1MIt8Bg0I2WJUEwsiYEhqmyLMS3NH1e_z"
+      },
+      {
+       "name": "Visa - LeetCode.pdf",
+       "id": "1iIPFRcwcNNuwz9GyhijVOZxzJv6exuhU"
+      },
+      {
+       "name": "VMware - LeetCode.pdf",
+       "id": "1QpuTKd6UEmLrZ4MPiWmJrh58EepbAnEJ"
+      },
+      {
+       "name": "VMware Tagged LeetCode Problems.pdf",
+       "id": "1xsbS8Q4Ybax2XpxRaFTnsYmVjB96k_Tw"
+      },
+      {
+       "name": "Walmart Labs - LeetCode.pdf",
+       "id": "1QxQTZ78UEXM-8-DExUxsXMS4vj6yrmBQ"
+      },
+      {
+       "name": "𝐀𝐌𝐀𝐙𝐎𝐍 𝐒𝐃𝐄 𝐑𝐄𝐕𝐈𝐒𝐈𝐎𝐍 𝐒𝐇𝐄𝐄𝐓.pdf",
+       "id": "1Kjnp9mKch4L0Prz0yDB2vfEhm3JawtmK"
+      }
+     ]
+    },
+    {
+     "name": "Competitive Programming",
+     "folder": "1a-txbs8G6BR8Wm-EjqtTWjWGJcLCXtY4",
+     "items": [
+      {
+       "name": "competitive programming.pdf",
+       "id": "1SvEWf690Sr2uiELCbIbpSRGI9WZZYw3l"
+      }
+     ]
+    },
+    {
+     "name": "DSA Common Notes",
+     "folder": "1GpuAeFYpHvjDdfVFx9TqLT6vsX2bNqSc",
+     "items": [
+      {
+       "name": "Best guide to prepare DSA.pdf",
+       "id": "1EOtM7-uROKm4LpUBuP8HPTFWe3GPYvrc"
+      },
+      {
+       "name": "data structure - handwritten .pdf",
+       "id": "18Bmzv6qKCUdWUzY0nzT-FT0a0Mnitk6W"
+      },
+      {
+       "name": "Data Structure _Algorithms_MadeEasy.pdf",
+       "id": "1-b9rJ09YBAZ40l72FDvUrYiUeDDwDaO2"
+      },
+      {
+       "name": "Data Structures and Algorithms - Narasimha Karumanchi.pdf",
+       "id": "13DC2KsnYNEPBF89OpEftZwAPTZWE32aF"
+      },
+      {
+       "name": "Data Structures In Real Life.pdf",
+       "id": "1lSh2KaKtnTg4pMt50v_PT7cgy1CAS2Lg"
+      },
+      {
+       "name": "Data Structures Notes-1.pdf",
+       "id": "1u41xo0x-OWxzCujFPELqavRs_CzLo01z"
+      },
+      {
+       "name": "DSA - Raghav Sir.pdf",
+       "id": "17tw6yd248j6DhhZJvH7rYCElLgaXFnR0"
+      },
+      {
+       "name": "DSA - Real World Examples.pdf",
+       "id": "17yLnV5K0Uehz1ZxdwumjNTLnuE-CvivO"
+      },
+      {
+       "name": "DSA Notes .pdf",
+       "id": "1xSaSFJ3Y8r_5lRPgI-O2ct_m-sIiTpz5"
+      },
+      {
+       "name": "Dsa notes-1.pdf",
+       "id": "17iK8jN78wVTZ4-AKIEbygddSmlzsWSYW"
+      },
+      {
+       "name": "DSA Notes_Handwritten Notes.pdf",
+       "id": "17aWcwlYQjX4s4s1_CVPnLn02Ci1CmrCq"
+      },
+      {
+       "name": "DSA Questions And Solutions.pdf",
+       "id": "17xKAqAXap3av4vgW-ZFaI0N7oTA5ScJF"
+      },
+      {
+       "name": "Practice.html",
+       "id": "1zWr8RroPSTTJXvO5iGtVC5Qh4uXqyypm"
+      },
+      {
+       "name": "𝐃𝐚𝐭𝐚 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐬 𝐀𝐧𝐝 𝐀𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦𝐬.pdf",
+       "id": "1dkIsNvOWp0P0OIb8JZQqs_OM0unByPBa"
+      }
+     ]
+    },
+    {
+     "name": "DSA Concept Wise Resources",
+     "folder": "14rCsiU629EbsieSeOgf1rjneWtk9pcNB",
+     "items": [
+      {
+       "name": "Arrays",
+       "folder": "16oFuHxghVj1Zja1s9sFFDkYS9wdMh2wi",
+       "items": [
+        {
+         "name": "Array - LeetCode.pdf",
+         "id": "16KjukCCITgJQ9fdw1azDIQboO74dL6jK"
+        },
+        {
+         "name": "Array 2.pdf",
+         "id": "19DXxmAJ_FEBWPYEnOeAqGrKeqrw0Kxzx"
+        }
+       ]
+      },
+      {
+       "name": "Bit Manipulation",
+       "folder": "191MSCA684NVKY7VOyBud5BdXK7FlFLR-",
+       "items": [
+        {
+         "name": "Bit Manipulation Clean Notes.pdf",
+         "id": "196qK1t0E_S05itrJysn1xhj4YlPHEyvV"
+        },
+        {
+         "name": "Bit Manipulation Notes By Kapil Bhaiya .pdf",
+         "id": "19BV59usiSK96Qe5YK90InEc1malGOt6b"
+        },
+        {
+         "name": "Bit Manipulation Notes By Kapil Yadav.pdf",
+         "id": "19Bul14Wq02hT4ygTezzP7mg4f786BxBg"
+        }
+       ]
+      },
+      {
+       "name": "Greedy Algorithms",
+       "folder": "173uz5piqWn_c_JXncFHcWG9kBFMnkazc",
+       "items": [
+        {
+         "name": "GREEDY APPROACH.pdf",
+         "id": "174kBhOun47ie_n_qWbsy8JnH8hPylwWQ"
+        }
+       ]
+      },
+      {
+       "name": "Linked Lists",
+       "folder": "14uAEVrRJ-qvHoYdYJKSx7ZKMmWMO4w26",
+       "items": [
+        {
+         "name": "Linked List revision notes.pdf",
+         "id": "15JWVIKy-_Tlf6lkuijixBEtbbB62WJvK"
+        }
+       ]
+      },
+      {
+       "name": "Recursion",
+       "folder": "1537q8AHPuEnhaUd072Wp9FHlKxQKS95A",
+       "items": [
+        {
+         "name": "Recursion _ Backtracking .pdf",
+         "id": "15h9W6yS6eKzZuMHlAWBT5drZd1jlMfFT"
+        },
+        {
+         "name": "Recursion and BackTracking Problems.pdf",
+         "id": "15IO_kLcZbrKfu6rRRzWFIGeao2sz-TkR"
+        },
+        {
+         "name": "Recursion.pdf",
+         "id": "157tVwpBqKIZsdDYAQuwiF5yE8ln_i4Pr"
+        }
+       ]
+      },
+      {
+       "name": "Sorting",
+       "folder": "14weTfokTidaNRamxo2K6ae6SiVp5uBUn",
+       "items": [
+        {
+         "name": "Sorting Algorithms .pdf",
+         "id": "14yZ75a3Ip1XSxGPpY8zsr6o2kN-EPtOR"
+        },
+        {
+         "name": "SORTING ALGORITHMS.pdf",
+         "id": "15iD8BTBbW26fgiX4Bwnwob5OeHMKHpxN"
+        },
+        {
+         "name": "Sorting and Searching .pdf",
+         "id": "152i2LwXgnG6Ot8xBW2hT07kxUzbrvKW1"
+        },
+        {
+         "name": "Sorting-Algorithm.pdf",
+         "id": "152qG5qBNhfCO7KI9bPlQ3NUsh1w8Y1gH"
+        },
+        {
+         "name": "sorting.pdf",
+         "id": "150j-DlIiJjT77cO6ceMYmrpBlkK37Ihy"
+        }
+       ]
+      },
+      {
+       "name": "Stacks & Queues",
+       "folder": "16Io3HkDGaLa6g3H2a1vrZSJvHEIXt0xE",
+       "items": [
+        {
+         "name": "Stack _ Queue.pdf",
+         "id": "162kAMH__C13kpLD6roI-zSgfh0B5KhV-"
+        }
+       ]
+      },
+      {
+       "name": "Strings",
+       "folder": "14rPMtsoRGx4WWH8Xr5b0SgVas97sH649",
+       "items": [
+        {
+         "name": "String - LeetCode.pdf",
+         "id": "15u7i5_RUNDqemAAmMeuVobKZwYN__qko"
+        }
+       ]
+      },
+      {
+       "name": "Trees & Graphs",
+       "folder": "16PNZ9fmvKdR5Q5BlsiDZH90_xSGzPR1x",
+       "items": [
+        {
+         "name": "Breadth-first Search - LeetCode-1.pdf",
+         "id": "16TNMbL2OKLACFsfRqK1sQKAMVnXT6H7I"
+        },
+        {
+         "name": "Depth-first Search - LeetCode.pdf",
+         "id": "16eJ187S98-9rD6Rt6I_4F75-3bIJ_q4d"
+        },
+        {
+         "name": "Graph Algorithms.pdf",
+         "id": "16tITEoemOZKCY_a_zbYehz1kwoqe9d-n"
+        },
+        {
+         "name": "GRAPH NOTES BY KAPIL YADAV.pdf",
+         "id": "17-UZjX3kip8jbJdMRLn5_tj4PYTKuO7X"
+        },
+        {
+         "name": "Graph Roadmap.pdf",
+         "id": "171-mquyrm8ofQgLHMsErtaUmZOf4E3_1"
+        },
+        {
+         "name": "Tree Data Structure Notes.pdf",
+         "id": "16EydVanL9BYcM47F6wXF9yogv3Wp2EDM"
+        },
+        {
+         "name": "Tree Data Structure Part 2.pdf",
+         "id": "168p5_QwpsQ4HZqNYfkVwKKxchb8j4sSr"
+        }
+       ]
+      },
+      {
+       "name": "DSA The Best Concept Wise Information.pdf",
+       "id": "17PyF0bLMw9xKFGrhKZGasrgmgPxdO18s"
+      },
+      {
+       "name": "SORTING ALGORITHMS.pdf",
+       "id": "15iBaTzstQPVTr1MMVhcfEaDz21MZW5fl"
+      }
+     ]
+    },
+    {
+     "name": "DSA Practise",
+     "folder": "17CvDuPvpfz2AgjkcZ0IMN33UBIREaCVB",
+     "items": [
+      {
+       "name": "DSA Imp 170 Questions.pdf",
+       "id": "17GuAir5kt0TKMLxNXfY7g0mUzYN9REJd"
+      }
+     ]
+    },
+    {
+     "name": "Dynamic Programming",
+     "folder": "1XOzTdMFkBy6tY4UESYFHD1G37rjxdDNI",
+     "items": [
+      {
+       "name": "DP (dynamic programming) for Beginners.pdf",
+       "id": "1iv_uPXbezM41w34t8Avlbll8MYk3TOuu"
+      },
+      {
+       "name": "Dynamic Programming - LeetCode.pdf",
+       "id": "1prS0o0EpatLwgqS3_o6EJDbl763NePET"
+      },
+      {
+       "name": "Dynamic programming notes (basic).pdf",
+       "id": "1yLvJ2h7BCN-ktX194Ih-HR0zzrq_wTn7"
+      },
+      {
+       "name": "Dynamic Programming part-1.pdf",
+       "id": "1wQasY4b4ftjsftIk-vT6hyAvnw9B1vWl"
+      },
+      {
+       "name": "Dynamic Programming Part-2 .pdf",
+       "id": "1mOq74TmlGDyFi5W0IAUZVz2Muov-ve3S"
+      },
+      {
+       "name": "Dynamic Programming.pdf",
+       "id": "1D_rZ7Rur-aFsKz_a2BUNG9zHgGNHSkfG"
+      }
+     ]
+    },
+    {
+     "name": "Interview Preparation",
+     "folder": "1vr3MAWlOF5fW3VO_9_0hcHdR5PIJAeOE",
+     "items": [
+      {
+       "name": "Leetcode",
+       "folder": "1fI9LJJn0Hym0_3WSF2c_GKD2aX--Xf5b",
+       "items": [
+        {
+         "name": "IMPORTANT DSA PROBLEMS LIST.xlsx",
+         "id": "1QSdfnpLCFSB1afjnGdmgaFhly9ddeOd8"
+        },
+        {
+         "name": "IMPORTANT_DSA_Problem_List.pdf",
+         "id": "1m_uh3y7MQKs3Yov4USLnWsJSREY5Q_e_"
+        },
+        {
+         "name": "LeetCode_Most_Asked_Questions.pdf",
+         "id": "1ZFTucuZt1eUqY9XPKUyNVB1GdR-jc4Yu"
+        },
+        {
+         "name": "LeetCode_TopicWise_Cheatsheet.pdf",
+         "id": "14j-tn4DJ8t9_v_4dr2MXPDw25BH-7tQl"
+        },
+        {
+         "name": "Miscellaneous Leetcode Question with Solutions.pdf",
+         "id": "1bibd-Dsi5A9WANkBhk-ubPvg4Lm14QVO"
+        }
+       ]
+      },
+      {
+       "name": "A Guide to Coding Interviews.pdf",
+       "id": "19MpPi5eJxTGLhND16Sd6KQF5o2BDX5Ns"
+      },
+      {
+       "name": "Be Placement Ready for Arrays.pdf",
+       "id": "11AMN07VWG1nLN--QM6DDN7K0p1xXvvHE"
+      },
+      {
+       "name": "DSA .pdf",
+       "id": "1UIf6QaHn0C0jhwlpzcMNsR_BWXSBYIcn"
+      },
+      {
+       "name": "How to prepare for your SDE interview at Amazon.pdf",
+       "id": "1Zl2Y178o8W-hEYDbRHsjpsEdUgLD3s64"
+      },
+      {
+       "name": "How to prepare for your SDE interview at Google.pdf",
+       "id": "1WJPx_B3N9u01yaVznIBXm5E9zGv0hfTJ"
+      },
+      {
+       "name": "How to prepare for your SDE interview at Microsoft.pdf",
+       "id": "1lnTQhYjRH57ZA3MLu0AjiiF28sFRcPlW"
+      },
+      {
+       "name": "Internship Preparation Guide.pdf",
+       "id": "1SzRLaa97ZrZEl7CKI7JybX3ZmzvFLS79"
+      },
+      {
+       "name": "Most asked questions .pdf",
+       "id": "1iOk36gFuBAyJRTti1ARsZ2bzC8jEyGSy"
+      },
+      {
+       "name": "Stack and Queue.pdf",
+       "id": "1JfNnGZVWtG2SzK7dBX6Yi5IarLzSdoUP"
+      }
+     ]
+    },
+    {
+     "name": "The Best Materials On DSA",
+     "folder": "1HWKovNBImHmyoNlEFEzl71KOiVa3QezO",
+     "items": [
+      {
+       "name": "12+Rules+to+Learn+to+Code+eBook-Copyright+App+Brewery.pdf",
+       "id": "1520ppUT9W_nr1Mgme22d6ayC8rex62mM"
+      },
+      {
+       "name": "Best YouTube links sheet on DSA and other .pdf",
+       "id": "17RKMqk5KT-1hf4O8wM4VssV_WrG4L7RX"
+      },
+      {
+       "name": "Coding Interview Preparation.pdf",
+       "id": "17QD6fRDu349HZ4n_wedJYOWlUvwxkAvu"
+      },
+      {
+       "name": "coding interview resources.pdf",
+       "id": "1I1A5aZos2Zer-O1iukzJ3GuejCea44Jn"
+      },
+      {
+       "name": "Coding_Approaches_To_Master_DSA.pdf",
+       "id": "1hhjE2SV92IrABVDm7YYcSuwF3uVIZk5d"
+      },
+      {
+       "name": "Complete_DSA_Guide_ROADMAP.pdf",
+       "id": "1yNt61uKO2X0xeBsViwSdKyZFKoO95KRf"
+      },
+      {
+       "name": "Cracking the Coding Interview.pdf",
+       "id": "1gkkrrv-2fT98Yfv4N1qQZfmMKtuIpURB"
+      },
+      {
+       "name": "Data Structures And Algorithms Roadmap.pdf",
+       "id": "1-hEXssYSTZKfo5htTbYfF_bkqZdQJ1B8"
+      },
+      {
+       "name": "Data Structures_In RealLife.pdf",
+       "id": "1JOcqNctPU8iPgVoBamK8jQumXJEweP6R"
+      },
+      {
+       "name": "DSA by Shradha Didi _ Aman Bhaiya.xlsx",
+       "id": "11W3iOrLtcTgJLtk7TVkHd49-XzDAD3ON"
+      },
+      {
+       "name": "DSA Complete Interview Guide.pdf",
+       "id": "1FxG1s5onKQtuV7YRx6oQD6s17N1cbVcr"
+      },
+      {
+       "name": "DSA Notes_Flow_Diagram.pdf",
+       "id": "1CcLjAcUGJxAK9VQfi7YEwvIp8Uns8gD3"
+      },
+      {
+       "name": "DSA Python Kent Lee.pdf",
+       "id": "17BqHZTK9IQFBKVqxaNOY-bTFM-22-wMe"
+      },
+      {
+       "name": "DSA sheet by Shradha .pdf",
+       "id": "17VwtDXJwh5abzg6WKoGyW0I892fJ3ZB_"
+      },
+      {
+       "name": "DSA Topic Tree.pdf",
+       "id": "17tbxWlWn8NahRkFpo1rGq_kqE6ftWX0q"
+      },
+      {
+       "name": "DSA_concept_wise_information.pdf",
+       "id": "151NGe8DM6e6IcIU6GmWDQlhXs-dGTN8Y"
+      },
+      {
+       "name": "DSA_Pre-Placements Checklist.pdf",
+       "id": "1oGtU8_osJoa0gwMyG4MZzcyGhFvt-DO6"
+      },
+      {
+       "name": "IMPORTANT DSA cheatsheet.pdf",
+       "id": "1dzaLsRoPGJwgGNM3MtrmWuY1T68UfU95"
+      },
+      {
+       "name": "IMPORTANT DSA PROBLEMS LIST.xlsx",
+       "id": "1-uIr_3175loPtLlNLwyIS6vILLOqjCFH"
+      },
+      {
+       "name": "Leetcode_s optimised usage by Bosscoder.pdf",
+       "id": "16no_aGk5szIfZWQ-plmzuiRhKyqoWBmw"
+      },
+      {
+       "name": "MAANG Interview Preparations_Approaches.pdf",
+       "id": "19LmDju0KTtu3049LRT3Rm3JCztTMO23V"
+      },
+      {
+       "name": "Thriver Ashish's Complete DSA Sheet.pdf",
+       "id": "1pO81-btFpfscaX-LHNbmk0dS5LYXnKWD"
+      },
+      {
+       "name": "Thriver Ashish_s DSA Sheet.pdf",
+       "id": "1ezhYPYk-RmCZuqvTJ81v8oWHNe08sRaQ"
+      },
+      {
+       "name": "Time Complexity of Algorithms.pdf",
+       "id": "1XSXj6Gp_OxQO8wF92VZ6-41Hrs0oAsa8"
+      },
+      {
+       "name": "𝐓𝐲𝐩𝐞𝐬 𝐨𝐟 𝐃𝐚𝐭𝐚 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐬.pdf",
+       "id": "1oAm7QVDWoYGnf4YLTn2D1Cs-skdGZ7vV"
+      },
+      {
+       "name": "🔺100 IMPORTANT LEETCODE 🔺Q&A ✔️.pdf",
+       "id": "1flNiO85GX29vHzwCvOCX0d6LRBPSzMq_"
+      },
+      {
+       "name": "🔺LEETCODE🔺 COMMON INTERVIEW Q&A ✔️.pdf",
+       "id": "1VCeRRUrn68MZFlJCmXDsblz94wTGixh9"
+      }
+     ]
+    },
+    {
+     "name": "Time Complexity of Algorithms",
+     "folder": "1i4mxJ93Z6uJmkCWcXAnO5ZW9UPcSdt6Z",
+     "items": [
+      {
+       "name": "Big O Notation.pdf",
+       "id": "1_GyFcqB9uH5d18trF3TPXo4XG54mhwkU"
+      },
+      {
+       "name": "Roadmap to learn DSA from scratch.pdf",
+       "id": "11FOpe0TesJBZ7KszsYbfLpG48NsdBMuo"
+      },
+      {
+       "name": "Time Complexity of Algorithms.pdf",
+       "id": "1Ot2vDHnzbBjCx2KyOsxO6_iE7ro2X6pN"
+      }
+     ]
+    },
+    {
+     "name": "BEGINNER'S CODING SHEET.pdf",
+     "id": "1-3TL0aA1yruvKK_YJp86epPubfC5QiY0"
+    },
+    {
+     "name": "Crack Any Product Based Company 🔥.pdf",
+     "id": "1Sy571K3WyHVWvE-BpWbWG8oydMYquXrI"
+    },
+    {
+     "name": "Data Structure And Algorithms .pdf",
+     "id": "1gCtKWr0gfeIZkg4pPi1m_VLSldgvHgfP"
+    },
+    {
+     "name": "DSA - Real World Examples.pdf",
+     "id": "17yqwqMJvsLHIZcnnacLycqKwWMIg5N0U"
+    },
+    {
+     "name": "DSA PATTERNS.pdf",
+     "id": "1796C5JD-LPSai3TtvDqQr-BLlY96WbZ2"
+    },
+    {
+     "name": "Golden Rules for solving a Coding Qn in an Interview.pdf",
+     "id": "175YN7Hwh_CuI2Lp2DYdRr-kwwRmySdFL"
+    },
+    {
+     "name": "How To Imporove Programming Logic.pdf",
+     "id": "19WDOiNxYVkE4Ntvmkn8iqOTTQBCNxtxN"
+    },
+    {
+     "name": "How to learn DSA.pdf",
+     "id": "1espqoa27H4ypRB3Roskxv2i2ZuSTLcWU"
+    },
+    {
+     "name": "IMPORTANT DSA cheatsheet.pdf",
+     "id": "1b6AV0Jlvu7jUk6Twixo---7_LMt-ELaB"
+    },
+    {
+     "name": "IMPORTANT DSA PROBLEMS List Backup.xlsx",
+     "id": "1NhB635ldtFDj6BEs0iyXjL2fs0MhZhv9"
+    },
+    {
+     "name": "Notes for Coding Interview Questions .pdf",
+     "id": "1ppF2wF6vGFOWyHbgPNa_OwZZcAqjfw5H"
+    },
+    {
+     "name": "Problem solving in DS and Algorithms.pdf",
+     "id": "1BTpcAqQ0BySHad80O1aD_lG0nYkpM0OI"
+    },
+    {
+     "name": "Roadmap to learn DSA from scratch.pdf",
+     "id": "11HFqfXlAkFQL4ggGnQU2xqzUtUmdniug"
+    },
+    {
+     "name": "Study Coding Effectively - Ashish .pdf",
+     "id": "1OPiSi6o4rgmTKhK2BqTTgzCISMGV8OAC"
+    }
+   ]
+  },
+  {
+   "id": "1hJlxWGMr1UfV9UH84d_HjFP7InTMpPII",
+   "title": "2000 top companies HR email IDs",
+   "blurb": "Company-wise HR contacts for cold emails and referrals.",
+   "items": [
+    {
+     "name": "CompanyWise HR contact (1).pdf",
+     "id": "1bu5GMQg-t0s7znNGmfJG-kaekXN_kFr8"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "repo": "company-wise-dsa",
+  "owner": "nishant-Tiwari24",
+  "companies": true,
+  "family": [
+    {
+      "name": "company-wise-dsa",
+      "stars": 5971,
+      "forks": 1124,
+      "branch": "main",
+      "pushed": "2026-11-11T05:25:39Z"
+    },
+    {
+      "name": "coding-resources",
+      "stars": 3599,
+      "forks": 627,
+      "branch": "main",
+      "pushed": "2025-09-27T06:18:13Z"
+    },
+    {
+      "name": "company-wise-projects",
+      "stars": 2212,
+      "forks": 276,
+      "branch": "main",
+      "pushed": "2025-01-01T10:10:48Z"
+    },
+    {
+      "name": "skills-for-hackathon",
+      "stars": 701,
+      "forks": 85,
+      "branch": "main",
+      "pushed": "2025-07-07T08:16:51Z"
+    },
+    {
+      "name": "roadmap",
+      "stars": 306,
+      "forks": 38,
+      "branch": "main",
+      "pushed": "2025-07-05T12:34:01Z"
+    },
+    {
+      "name": "paypal-series",
+      "stars": 257,
+      "forks": 30,
+      "branch": "main",
+      "pushed": "2024-12-05T07:51:22Z"
+    },
+    {
+      "name": "government-internships-2025",
+      "stars": 65,
+      "forks": 2,
+      "branch": "main",
+      "pushed": "2025-08-15T08:14:21Z"
+    }
+  ],
+  "drive": [
+    {
+      "id": "1NlbJI1MAfb4UfL5h5AoaeO6-UlA3hF22",
+      "title": "Company-wise DSA PDFs",
+      "blurb": "LeetCode-tagged question sheets and interview guides for Google, Amazon, Microsoft, Facebook, Oracle, Walmart and more."
+    },
+    {
+      "id": "1Da_v5uHIvBscWcRRgMsYGq-hJ00dQL9Y",
+      "title": "50 tricks to identify DSA patterns",
+      "blurb": "Patterns, cheat sheets, concept-wise notes, algorithms, dynamic programming and interview preparation."
+    },
+    {
+      "id": "1hJlxWGMr1UfV9UH84d_HjFP7InTMpPII",
+      "title": "2000 top companies HR email IDs",
+      "blurb": "Company-wise HR contacts for cold emails and referrals."
+    }
+  ]
+}
